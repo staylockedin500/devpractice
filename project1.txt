@@ -1,5 +1,6 @@
 This is my second update. 
 I am learning Git and Linux seriously.
 
-Feature1 branch test 
+This line was changed inside master
+ 
 
